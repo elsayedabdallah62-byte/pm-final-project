@@ -56,3 +56,13 @@ We will protect compliance checklist accuracy throughout the test and monitor on
 - Keep B3 (Shift Handoff Wizard), B5 (Step Progress Indicator), and other feature changes outside this experiment.
 
 The 30% target remains the expected improvement; the 20% MDE is the planned detectable effect and minimum observed shipping threshold, not proof that the true improvement is at least 20%. No missing numerical values have been assumed.
+## Findings & Decision
+
+The experiment has not yet been conducted.
+
+Final results and the Ship, Iterate, or Kill decision
+will be documented after the experiment is completed
+and the predefined shipping criteria are evaluated.
+
+Current status: Experiment design completed.
+Actual launch is on hold pending pre-launch validation.
