@@ -42,3 +42,60 @@
 - **B9 Compliance Audit Trail Export**, Supports regulatory audits but does not directly reduce daily dispatch workflow time.
 
 - Prototype/roadmap screenshot link (paste into your deliverables): https://github.com/elsayedabdallah62-byte/pm-final-project/blob/main/04-roadmap/RouteLogic_Roadmap_Screenshot.png
+## Simplified PRD – B1 One-Click Compliance Checklist
+
+**Target Persona:** Frontline Fleet Coordinator.
+
+**Problem Statement:** The existing manual compliance process takes an average of 14.6 minutes, creating operational delays and unnecessary manual effort.
+
+**Product Objective:** Reduce average daily dispatch workflow completion time by 30% while maintaining or improving compliance checklist accuracy.
+
+### MoSCoW Prioritization
+
+**Must-Have:**
+
+- Pre-filled daily compliance checklist using available data.
+- Review and edit checklist information before submission.
+- Validate mandatory fields and highlight missing or invalid information.
+- One-click submission after successful validation and user verification.
+- Display submission confirmation and update the dashboard compliance status.
+
+**Should-Have:**
+
+- Draft saving.
+- Checklist history.
+
+**Won't-Have for the Initial Pilot:**
+
+- External integrations.
+- PDF exports.
+- Advanced AI recommendations.
+
+### Key Acceptance Criteria
+
+- The coordinator can review and modify pre-filled checklist information.
+- Submission is disabled when mandatory information is missing or invalid.
+- Editing any checklist field after verification automatically resets the verification checkbox.
+- Submission remains disabled until the updated information is verified again.
+- Successful submission displays confirmation and updates the dashboard compliance status.
+
+### Prototype Testing & Validation
+
+During prototype testing, a potential issue was identified with the verification checkbox remaining selected after editing the odometer value.
+
+Following investigation and retesting, the final test confirmed that modifying a checklist field automatically resets verification and disables submission until the coordinator confirms the updated information.
+
+This protects compliance accuracy while simplifying the daily workflow.
+
+### Interactive Prototype
+
+**Live Prototype:** https://routelogic-velocity-compliance.lovable.app/
+
+**Prototype workflow:** Dispatch Dashboard → Start Compliance Checklist → Review and Edit Information → Validate Mandatory Fields → User Verification → Submit Checklist → Confirmation and Updated Dashboard Status.
+
+### Success Metrics
+
+- **Primary Metric:** 30% reduction in average daily dispatch workflow completion time.
+- **Secondary Metric:** Reduction in compliance checklist completion time from the current 14.6-minute baseline.
+- **Guardrail:** Maintain or improve compliance checklist accuracy.
+- **Pilot Scope:** Four weeks across three selected customer accounts.
