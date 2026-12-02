@@ -111,8 +111,7 @@ compliance accuracy.
 
 ---
 
-**Prepared by Elsayed Abdullah**
-
-Product School – Product Management Foundations
-
-December 2026
+- **Participant:** Elsayed Abdullah
+- **Program:** Product School – Product Management Foundations
+- **Project Type:** Individual Project – B2B
+- **Completion Date:** December 2026
